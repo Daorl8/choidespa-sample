@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>document.documentElement.className+=' js';</script>
+<title>초이드스파 CHOI DE SPA | 청주 비하동 프라이빗 에스테틱</title>
+<meta name="description" content="청주 비하동 초이드스파. 대표원장 1:1 맞춤 관리 · 100% 예약제 · 페이셜&amp;바디&amp;헤드 흐름케어 전문 스파." />
+<meta name="theme-color" content="#2E1E17" />
+<link rel="canonical" href="https://choidespa-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="초이드스파 CHOI DE SPA" />
+<meta property="og:title" content="초이드스파 CHOI DE SPA | 청주 비하동 프라이빗 에스테틱" />
+<meta property="og:description" content="당신의 선택을 빛나게 하는 공간 · 대표원장 1:1 맞춤 관리 · 100% 예약제" />
+<meta property="og:url" content="https://choidespa-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://choidespa-sample.lgt3232.workers.dev/og-cd.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon-cd.png" type="image/png" />
+<link rel="apple-touch-icon" href="favicon-cd.png" />
+<link rel="preload" href="cd-pretendard.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="cd-marcellus.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+/* ===== sample_base ===== */
+:root{ --head:72px; --focus:#2E1E17; }
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body{ margin:0; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+body{ word-break:keep-all; overflow-wrap:break-word; }
+.nw{ white-space:nowrap; }
+:focus-visible{ outline:2px solid var(--focus); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; z-index:300; padding:8px 12px; background:#111; color:#fff; }
+.skip:focus{ left:8px; }
+section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s; } }
+@media print{ .js .reveal{ opacity:1; transform:none; transition:none; } }
+/* ===== /sample_base ===== */
+
+@font-face{ font-family:"CD Pretendard"; src:url("cd-pretendard.woff2") format("woff2"); font-weight:300 700; font-display:swap; }
+@font-face{ font-family:"CD Marcellus"; src:url("cd-marcellus.woff2") format("woff2"); font-weight:400; font-display:swap; }
+:root{
+  --brown:#2E1E17; --brown2:#3A2820; --cream:#F5EFE7; --ivory:#EDE3D6; --card:#FBF8F3;
+  --ink:#2E1E17; --soft:#6B5A4F; --gold:#B39A74; --gold-t:#CDB48C; --line:#DED2C3;
+  --ko:"CD Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --en:"CD Marcellus","CD Pretendard",Georgia,"Times New Roman",sans-serif;
+  --r:2px; --wrap:1120px;
+}
+body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-size:16px; line-height:1.75; letter-spacing:-.005em; }
+.wrap{ width:min(var(--wrap), 100% - 40px); margin-inline:auto; }
+.en{ font-family:var(--en); letter-spacing:.06em; }
+.label{ font-family:var(--en); font-size:.78rem; letter-spacing:.32em; text-transform:uppercase; color:var(--soft); }
+.dark .label{ color:var(--gold-t); }
+.h2{ font-family:var(--en); font-weight:400; font-size:clamp(2rem,4.6vw,3.2rem); line-height:1.15; letter-spacing:.04em; margin-top:10px; }
+.sub{ margin-top:10px; font-size:1.02rem; color:var(--soft); }
+.dark{ background:var(--brown); color:var(--ivory); --focus:#EDE3D6; }
+.dark .sub{ color:#CFC1AF; }
+.sec{ padding:clamp(72px,10vw,128px) 0; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:50px; padding:.8em 1.6em; border:1px solid currentColor; border-radius:var(--r); font-size:.95rem; font-weight:600; letter-spacing:.02em; transition:background .25s ease, color .25s ease, border-color .25s ease; }
+.btn.solid{ background:var(--brown); color:var(--cream); border-color:var(--brown); }
+.btn.line{ background:transparent; color:var(--ink); }
+.dark .btn.solid{ background:var(--ivory); color:var(--brown); border-color:var(--ivory); }
+.dark .btn.line{ color:var(--ivory); border-color:rgba(237,227,214,.6); }
+@media (hover:hover){
+  .btn.solid:hover{ background:transparent; color:var(--brown); }
+  .btn.line:hover{ background:var(--brown); color:var(--cream); border-color:var(--brown); }
+  .dark .btn.solid:hover{ background:transparent; color:var(--ivory); }
+  .dark .btn.line:hover{ background:var(--ivory); color:var(--brown); border-color:var(--ivory); }
+}
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--cream); border-bottom:1px solid var(--line); }
+.bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:72px; }
+.logo{ display:inline-flex; align-items:center; gap:10px; color:var(--brown); }
+.logo svg{ width:30px; height:31px; fill:currentColor; flex:none; }
+.logo span{ font-family:var(--en); font-size:1.15rem; letter-spacing:.08em; white-space:nowrap; }
+.nav{ display:flex; align-items:center; gap:28px; }
+.nav a:not(.btn){ font-family:var(--en); font-size:.88rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--gold); } }
+.nav .btn{ min-height:42px; padding:.5em 1.15em; font-size:.88rem; white-space:nowrap; }
+.snav{ display:none; }
+
+/* 히어로 */
+.hero{ position:relative; overflow:hidden; text-align:center; padding:clamp(64px,9vw,112px) 0 clamp(48px,6vw,72px); }
+.hero .mono{ width:clamp(92px,11vw,132px); height:auto; margin:0 auto; fill:var(--ivory); }
+.hero h1{ margin-top:clamp(22px,3vw,30px); font-weight:400; }
+.hero h1 .en{ display:block; font-size:clamp(2.6rem,7.4vw,5.2rem); line-height:1.05; letter-spacing:.05em; color:var(--ivory); }
+.hero h1 .ko{ display:block; margin-top:14px; font-size:clamp(.95rem,1.6vw,1.1rem); font-weight:500; letter-spacing:.72em; text-indent:.72em; color:#D9CBB8; }
+.rule{ display:flex; align-items:center; justify-content:center; gap:18px; margin:clamp(26px,3.4vw,36px) auto 0; max-width:520px; font-family:var(--en); font-size:.8rem; letter-spacing:.34em; color:var(--gold-t); }
+.rule::before,.rule::after{ content:""; flex:1; height:1px; background:rgba(205,180,140,.5); }
+.hero .tag{ margin-top:clamp(20px,2.6vw,28px); font-size:clamp(1.15rem,2.2vw,1.45rem); font-weight:400; letter-spacing:.02em; color:var(--ivory); }
+.hero .btns{ justify-content:center; margin-top:30px; }
+.facts{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:clamp(52px,7vw,80px); border-top:1px solid rgba(205,180,140,.35); }
+.facts li{ padding:22px 12px 4px; font-size:.95rem; line-height:1.55; color:#E3D7C7; }
+.facts li + li{ border-left:1px solid rgba(205,180,140,.35); }
+.facts b{ display:block; font-family:var(--en); font-weight:400; font-size:.72rem; letter-spacing:.3em; color:var(--gold-t); margin-bottom:6px; }
+
+/* 흐르는 선 */
+.flow{ display:block; width:min(var(--wrap), 100% - 40px); height:56px; margin:0 auto; }
+.flow path{ fill:none; stroke:var(--gold); stroke-width:1; vector-effect:non-scaling-stroke; }
+
+/* 소개 */
+.about{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(32px,6vw,96px); align-items:start; }
+.about .lead{ font-size:clamp(1.3rem,2.6vw,1.75rem); line-height:1.55; font-weight:500; letter-spacing:-.01em; margin-top:22px; }
+.about .body p{ color:#4A3B32; font-size:1.02rem; }
+.about .body p + p{ margin-top:1.15em; }
+.about .body .em{ color:var(--ink); font-weight:600; }
+.pillars{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:clamp(48px,6vw,72px); }
+.pillars li{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:26px 24px 28px; }
+.pillars .no{ font-family:var(--en); font-size:.8rem; letter-spacing:.2em; color:var(--gold); }
+.pillars h3{ margin-top:10px; font-size:1.12rem; font-weight:600; }
+.pillars p{ margin-top:8px; font-size:.95rem; color:var(--soft); line-height:1.7; }
+
+/* 흐름 찾기 */
+.finder{ text-align:center; }
+.finder .chips{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:30px; }
+.chip{ min-height:48px; padding:.6em 1.3em; border:1px solid var(--line); border-radius:999px; background:var(--card); font:inherit; font-size:.95rem; color:var(--ink); cursor:pointer; transition:background .25s ease, color .25s ease, border-color .25s ease; }
+.chip small{ display:block; font-family:var(--en); font-size:.66rem; letter-spacing:.22em; color:var(--gold); line-height:1.2; }
+.chip[aria-pressed="true"]{ background:var(--brown); color:var(--ivory); border-color:var(--brown); }
+.chip[aria-pressed="true"] small{ color:var(--gold-t); }
+@media (hover:hover){ .chip:hover{ border-color:var(--brown); } }
+.finder .note{ margin-top:16px; font-size:.86rem; color:var(--soft); }
+
+/* 메뉴북 */
+.menu-head{ display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:18px; }
+.tabs{ display:flex; flex-wrap:wrap; gap:6px 4px; }
+.tabs a{ padding:6px 10px; font-family:var(--en); font-size:.82rem; letter-spacing:.14em; color:#CFC1AF; border-bottom:1px solid transparent; }
+.tabs a.on{ color:var(--ivory); border-bottom-color:var(--gold-t); }
+@media (hover:hover){ .tabs a:hover{ color:var(--ivory); } }
+.book{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,3vw,32px) clamp(28px,5vw,72px); margin-top:clamp(40px,5vw,60px); }
+.grp{ position:relative; padding:26px 0 8px; border-top:1px solid rgba(205,180,140,.45); scroll-margin-top:calc(var(--head) + 24px); transition:background .6s ease; }
+.grp.hl{ background:rgba(237,227,214,.07); box-shadow:0 0 0 14px rgba(237,227,214,.07); }
+.grp .no{ font-family:var(--en); font-size:.8rem; letter-spacing:.24em; color:var(--gold-t); }
+.grp h3{ margin-top:6px; font-family:var(--en); font-weight:400; font-size:clamp(1.25rem,2vw,1.45rem); letter-spacing:.03em; color:var(--ivory); }
+.grp h3 small{ display:block; margin-top:2px; font-family:var(--ko); font-size:.86rem; letter-spacing:0; color:#CFC1AF; }
+.items{ margin-top:16px; }
+.items li{ display:flex; align-items:baseline; gap:12px; padding:11px 0; }
+.items .nm{ font-size:1rem; color:#EFE6DA; }
+.items .dots{ flex:1; min-width:24px; border-bottom:1px dotted rgba(205,180,140,.6); transform:translateY(-4px); }
+.items .pr{ font-family:var(--en); font-size:1rem; letter-spacing:.04em; color:var(--gold-t); white-space:nowrap; }
+.menu-note{ margin-top:clamp(32px,4vw,44px); font-size:.88rem; color:#CFC1AF; }
+.menu-cta{ margin-top:20px; }
+
+/* 예약 카드 */
+.reserve{ background:var(--brown); padding:clamp(64px,8vw,96px) 0; --focus:#2E1E17; }
+.card{ max-width:760px; margin:0 auto; background:var(--card); border-radius:var(--r); padding:clamp(36px,6vw,64px) clamp(24px,6vw,72px); text-align:center; box-shadow:0 0 0 1px rgba(179,154,116,.6), 0 0 0 8px var(--card), 0 0 0 9px rgba(179,154,116,.45); }
+.card .mono{ width:46px; height:auto; margin:0 auto; fill:var(--brown); }
+.card .h2{ font-size:clamp(1.7rem,3.6vw,2.4rem); }
+.card .sub{ margin-top:12px; }
+.card .btns{ justify-content:center; margin-top:28px; }
+.card .tel{ margin-top:22px; font-size:.95rem; color:var(--soft); }
+.card .tel a{ font-family:var(--en); font-size:1.15rem; letter-spacing:.06em; color:var(--ink); border-bottom:1px solid var(--line); }
+
+/* 오시는 길 */
+.visit{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(28px,5vw,72px); align-items:start; }
+.info{ margin-top:26px; border-top:1px solid var(--line); }
+.info .row{ display:grid; grid-template-columns:92px minmax(0,1fr); gap:12px; padding:16px 0; border-bottom:1px solid var(--line); }
+.info dt{ font-family:var(--en); font-size:.8rem; letter-spacing:.2em; color:var(--soft); padding-top:3px; }
+.info dd{ font-size:.98rem; }
+.info dd small{ display:block; margin-top:4px; font-size:.9rem; color:var(--soft); }
+.visit .btns{ margin-top:24px; }
+.mapframe{ display:block; width:100%; aspect-ratio:4/3; border:0; border-radius:var(--r); background:var(--ivory); }
+.links{ display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:22px; font-size:.92rem; }
+.links a{ border-bottom:1px solid var(--line); }
+@media (hover:hover){ .links a:hover{ border-bottom-color:var(--brown); } }
+
+/* 푸터 */
+.site-foot{ background:#22150F; color:#CDBFAE; padding:48px 0 52px; font-size:.88rem; --focus:#EDE3D6; }
+.site-foot .logo{ color:var(--ivory); }
+.site-foot .rows{ margin-top:18px; display:grid; gap:4px; }
+.site-foot a{ border-bottom:1px solid rgba(205,191,174,.35); }
+.site-foot .copy{ margin-top:16px; font-family:var(--en); letter-spacing:.12em; color:#A89786; }
+
+/* 휴대폰 하단 바 */
+.quick{ display:none; }
+
+@media (max-width:959.98px){
+  .about,.visit{ grid-template-columns:minmax(0,1fr); }
+  .book{ grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:899.98px){
+  :root{ --head:104px; }
+  .bar{ height:60px; }
+  .nav a:not(.btn){ display:none; }
+  .snav{ display:flex; justify-content:center; gap:clamp(14px,5vw,30px); height:44px; align-items:center; border-top:1px solid var(--line); }
+  .snav a{ font-family:var(--en); font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap; }
+  .facts{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .facts li:nth-child(3){ border-left:0; }
+  .facts li:nth-child(n+3){ border-top:1px solid rgba(205,180,140,.35); }
+  .pillars{ grid-template-columns:minmax(0,1fr); }
+  body{ padding-bottom:58px; }
+  .quick{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); position:fixed; left:0; right:0; bottom:0; z-index:60; background:var(--brown); padding-bottom:env(safe-area-inset-bottom); --focus:#EDE3D6; }
+  .quick a{ display:flex; align-items:center; justify-content:center; min-height:58px; font-size:.92rem; font-weight:600; color:var(--ivory); white-space:nowrap; border-left:1px solid rgba(237,227,214,.18); }
+  .quick a:first-child{ border-left:0; background:var(--ivory); color:var(--brown); }
+  .quick a:first-child:focus-visible{ outline-color:var(--brown); outline-offset:-4px; }
+}
+@media (max-width:519.98px){
+  .nav .btn{ padding:.5em .9em; }
+  .logo span{ font-size:1rem; }
+  .info .row{ grid-template-columns:minmax(0,1fr); gap:2px; }
+  .items .nm{ font-size:.95rem; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="cd-mono" viewBox="0 0 1032 1068"><path fill-rule="evenodd" d="M408 1061C402 1061 394 1060 390 1059C387 1059 380 1058 374 1057C365 1056 354 1054 336 1049C321 1045 310 1042 309 1041C308 1041 304 1040 300 1038C290 1036 278 1031 276 1030C276 1029 273 1028 269 1027C258 1022 250 1019 247 1017C246 1016 243 1015 242 1014C237 1013 219 1003 204 994C187 983 184 981 171 972C166 968 160 963 158 962C153 958 147 954 143 950C134 943 107 916 99 906C97 904 93 900 92 897C62 862 41 826 22 779C16 763 8 727 6 710C5 701 3 695 2 692C0 689 0 686 0 662C0 648 0 636 1 636C2 635 5 621 6 606C7 598 9 588 11 582C14 568 26 530 28 528C28 526 29 525 29 524C29 521 48 482 52 478C52 477 53 476 53 475C53 474 64 458 69 450C87 425 87 425 101 410C116 394 133 378 147 366C151 363 155 359 157 358C158 357 160 355 162 354C164 353 166 351 166 351C166 350 168 349 170 348C172 347 174 345 174 345C174 344 175 343 177 342C179 342 183 339 186 336C190 334 194 332 195 331C196 330 199 329 200 328C203 325 208 323 216 319C218 318 222 316 223 315C224 314 227 312 229 312C232 311 235 310 237 308C239 307 241 306 242 306C243 306 246 305 250 303C253 301 256 300 257 300C258 300 261 299 265 297C269 295 273 294 274 294C275 294 279 293 282 292C284 290 290 289 294 288C297 287 303 286 306 285C309 284 315 282 320 282C325 281 331 279 334 279C337 278 345 277 351 276C357 275 367 274 372 273C382 271 386 271 420 271C443 271 460 271 464 272C475 274 492 276 501 277C506 277 512 278 515 279C519 280 525 281 529 282C534 283 540 284 542 285C545 286 550 287 554 288C557 289 562 290 563 291C565 291 569 293 573 294C576 294 581 296 583 297C585 298 589 299 592 300C595 301 599 302 601 304C604 305 606 306 607 306C608 306 611 307 614 309C620 312 626 312 630 309C631 308 635 306 639 306C642 305 646 303 647 303C648 302 652 301 656 300C659 299 664 298 668 297C685 292 741 292 757 297C761 298 766 299 770 300C773 300 778 302 780 303C783 304 786 305 788 306C790 306 793 307 796 308C798 310 801 311 803 312C806 313 809 314 811 316C813 317 815 318 816 318C816 318 818 319 820 320C821 322 824 323 826 324C828 325 831 327 833 328C835 330 838 332 840 333C849 340 854 344 866 356C873 364 880 370 881 369C882 369 882 338 882 218C882 123 882 67 883 66C885 60 890 62 906 75C910 79 915 83 917 84C920 86 924 89 926 92C929 94 933 98 935 99C942 105 947 110 948 114C949 116 949 229 949 417C949 594 949 720 950 725C951 736 955 750 958 759C967 780 983 793 1008 798C1014 799 1020 801 1021 802C1025 804 1025 807 1021 810C1019 811 1017 811 1000 811C952 809 923 797 905 773C900 766 889 745 888 739C888 735 886 732 885 732C883 732 878 737 876 740C874 744 859 761 849 769C840 777 820 790 815 792C814 793 810 794 806 796C792 803 770 809 756 811C752 812 739 812 728 812C713 812 708 812 706 813C703 815 695 823 690 831C685 837 669 853 662 858C656 863 635 876 634 876C634 876 632 877 631 878C626 882 604 892 594 896C575 902 546 909 524 911C514 912 469 912 464 910C461 910 454 908 446 907C439 906 431 904 429 904C426 903 423 902 420 901C418 901 413 899 408 897C403 896 399 894 398 894C396 894 361 877 350 870C325 857 290 824 275 802C263 784 256 770 251 753C247 739 247 738 251 734C252 732 254 731 255 731C259 731 263 735 269 745C292 783 323 812 364 836C369 839 375 842 376 842C380 845 396 852 397 852C397 852 400 853 402 855C405 856 408 857 409 857C410 857 414 858 419 860C458 873 510 877 552 869C564 867 580 863 584 861C586 860 590 858 593 857C606 853 623 844 635 835C643 829 663 809 663 807C663 805 658 802 651 800C644 797 624 788 614 782C585 765 552 735 536 711C534 708 532 705 530 703C524 694 500 650 497 641C497 640 496 636 494 633C491 624 487 612 484 598C479 572 479 568 479 547C479 529 479 527 480 525C481 524 483 523 483 523C484 523 496 529 501 532C502 532 505 534 507 534C510 536 528 545 537 551C539 552 542 554 544 556C547 559 548 560 548 567C550 579 554 605 556 612C557 615 558 619 559 621C559 623 561 628 562 632C574 663 586 688 600 706C602 710 605 714 606 716C612 725 638 749 650 756C652 758 655 760 657 761C674 772 687 777 706 781C742 787 774 783 804 768C839 751 868 720 875 692C876 689 878 684 879 680L882 674L882 547L882 420L879 414C877 411 876 407 875 405C870 396 861 383 849 371C841 363 822 348 820 348C820 348 818 347 815 345C813 344 810 342 809 342C807 341 804 340 803 339C802 338 798 337 796 336C793 335 789 334 788 333C787 332 782 331 777 330C771 329 766 327 764 326C754 322 698 323 687 327C685 328 679 329 676 330C672 331 668 332 666 333C665 334 661 335 659 336C657 337 654 338 653 339C652 339 649 341 647 342C644 343 642 345 641 345C640 346 639 347 638 347C638 347 635 349 632 351C630 353 627 355 627 355C625 355 600 381 592 390C583 401 580 406 571 423C561 440 561 440 578 449C579 450 581 451 582 452C584 453 586 455 588 456C591 457 595 460 598 462C601 463 606 466 608 467C613 470 618 474 622 477C624 478 626 479 627 480C628 480 630 481 632 483C633 484 637 487 640 489C661 503 690 529 704 545C746 596 759 651 745 719C744 729 742 737 741 737C741 738 740 742 738 746C735 760 731 768 727 769C723 770 712 768 705 766C701 764 696 763 694 763C688 761 686 756 688 747C690 737 690 697 688 686C683 665 677 650 666 631C657 616 631 589 605 570C598 564 581 553 571 547C569 546 565 544 563 543C561 541 557 539 554 537C551 535 547 533 545 531C543 530 540 529 539 528C538 528 536 527 534 526C533 525 530 523 528 522C526 521 521 518 518 516C509 511 502 507 497 505C495 504 492 502 490 501C489 500 487 498 485 497C483 497 479 494 476 492C473 491 468 488 466 486C463 485 458 482 454 480C451 479 446 476 443 475C441 473 438 471 437 471C436 470 435 469 435 469C434 469 432 468 429 466C427 465 424 463 423 462C421 461 419 460 417 458C415 457 412 455 409 453C404 450 401 449 394 443C392 442 389 440 388 439C386 438 383 436 381 434C379 433 375 430 372 428C361 420 335 398 323 386C319 382 304 364 298 356C292 349 276 325 276 323C276 321 269 314 267 314C266 314 263 316 259 318C255 319 250 322 248 323C245 325 242 327 241 328C239 329 237 330 237 330C234 330 207 351 195 362C188 369 175 383 169 390C167 393 165 396 164 397C161 400 142 430 139 437C138 439 136 442 136 443C135 444 133 447 132 450C129 457 124 469 123 472C120 478 109 513 108 522C107 525 106 531 105 535C104 539 102 552 100 564C93 621 99 686 118 742C127 772 148 818 165 844C168 851 172 857 173 859C176 863 179 867 187 878C215 916 261 957 289 971C291 972 293 974 294 975C297 977 315 987 326 992C346 1002 343 1000 367 1008C372 1010 379 1012 382 1013C385 1013 391 1015 395 1016C424 1024 485 1027 514 1022C521 1021 528 1020 532 1019C536 1019 541 1018 544 1017C548 1016 553 1015 556 1014C570 1012 616 994 628 986C629 986 632 984 634 983C641 980 673 959 676 955C677 955 683 950 690 944C709 928 730 906 738 892C740 890 742 887 743 885C744 884 747 880 749 877C755 868 761 866 765 870C767 872 768 880 766 882C766 882 763 887 759 892C754 902 752 904 739 922C727 937 727 938 720 946C701 968 675 989 640 1012C635 1015 610 1027 596 1034C583 1039 557 1048 546 1051C542 1051 536 1053 534 1054C532 1054 522 1056 514 1057C505 1058 495 1060 492 1060C485 1061 422 1062 408 1061ZM513 410C514 409 519 404 523 397C527 391 532 384 533 382C537 376 549 362 552 360C554 359 555 357 555 355C555 353 551 348 549 348C548 348 546 347 544 346C540 342 535 339 529 336C526 335 523 333 522 333C521 332 519 331 517 330C514 329 511 328 509 326C507 325 505 324 504 324C503 324 501 323 499 322C497 321 493 319 491 318C488 318 485 316 484 316C483 315 479 313 475 312C471 311 467 310 467 309C466 309 462 307 459 306C455 306 450 304 449 303C447 303 441 301 436 300C431 300 423 298 418 297C410 295 407 295 383 295C355 295 353 295 354 299C355 302 370 316 383 326C385 328 389 331 391 333C392 334 396 337 398 339C401 341 404 344 407 345C409 347 412 350 414 351C416 352 420 355 423 357C426 359 429 361 430 361C430 361 431 362 432 363C433 363 435 365 437 366C443 369 450 374 458 379C462 382 465 384 466 384C466 384 468 385 470 387C471 388 474 390 476 391C477 391 479 393 480 393C481 394 482 395 482 395C483 395 486 397 488 398C491 400 494 402 494 402C495 402 497 404 500 406C504 409 507 410 511 411C511 411 512 411 513 410ZM256 278C254 277 253 276 252 273C251 270 250 265 249 261C233 203 242 150 274 100C283 88 283 87 293 77C306 63 329 43 335 41C336 41 338 40 340 39C341 37 347 34 353 31C376 19 405 11 432 7C454 5 508 6 520 9C522 10 528 11 533 12C537 12 543 14 546 15C548 15 553 17 557 18C567 21 577 24 583 27C586 28 589 29 589 29C590 29 594 31 598 32C601 34 605 36 605 36C606 36 610 38 614 41C619 43 624 46 626 47C629 48 632 50 633 51C642 57 651 63 654 65C655 66 658 68 659 69C660 70 662 71 664 72C669 75 675 81 686 90C695 98 697 100 698 103C699 106 699 122 699 159L698 210L696 213C692 216 677 216 670 213C667 211 666 210 661 194C658 185 654 175 653 172C652 169 650 165 649 162C646 155 634 130 631 125C616 100 590 70 576 60C573 59 569 56 566 54C564 52 560 50 558 49C548 43 533 36 533 36C532 36 530 35 527 34C524 32 519 31 516 30C512 29 508 28 506 27C502 26 478 23 466 23C442 23 425 26 404 34C400 36 395 37 395 37C394 37 392 38 391 39C390 40 387 41 386 42C353 59 324 92 312 127C301 158 299 181 305 208C310 226 314 239 318 248C324 260 323 262 310 264C305 265 300 266 298 267C297 268 293 269 290 270C287 271 282 272 278 273C262 279 259 280 256 278Z"/></symbol></svg>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="CHOI DE SPA 초이드스파 처음으로"><svg viewBox="0 0 1032 1068" aria-hidden="true" focusable="false"><use href="#cd-mono"/></svg><span>CHOI DE SPA</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#about">About</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+      <a class="btn solid" href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기"><a href="#about">About</a><a href="#finder">Flow</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero dark" id="top" aria-labelledby="hero-h">
+    <div class="wrap">
+      <svg class="mono reveal" viewBox="0 0 1032 1068" role="img" aria-label="초이드스파 모노그램"><use href="#cd-mono"/></svg>
+      <h1 id="hero-h" class="reveal"><span class="en">CHOI DE SPA</span><span class="ko">초이드스파</span></h1>
+      <p class="rule reveal" lang="en">PREMIUM PRIVATE SPA</p>
+      <p class="tag reveal">당신의 선택을 빛나게 하는 공간</p>
+      <div class="btns reveal">
+        <a class="btn solid" href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
+        <a class="btn line" href="https://pf.kakao.com/_xjJuyn" target="_blank" rel="noopener">야간예약 카카오채널</a>
+      </div>
+      <ul class="facts reveal" aria-label="초이드스파 한눈에">
+        <li><b>PRIVATE</b>청주 비하동 <span class="nw">프라이빗 에스테틱</span></li>
+        <li><b>1 : 1</b>대표원장 <span class="nw">1:1 맞춤 케어</span></li>
+        <li><b>CARE</b>윤곽 · 바디 · <span class="nw">헤드스파</span></li>
+        <li><b>RESERVATION</b>100% 예약제</li>
+      </ul>
+    </div>
+  </section>
+
+  <svg class="flow" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M0 28 C 180 4, 360 52, 600 28 S 1020 4, 1200 28"/></svg>
+
+  <section class="sec" id="about" aria-labelledby="about-h" style="padding-top:clamp(48px,7vw,88px)">
+    <div class="wrap">
+      <div class="about">
+        <div class="reveal">
+          <p class="label">About</p>
+          <h2 class="h2" id="about-h">Flow care spa</h2>
+          <p class="lead">피부와 몸의 흐름을 함께 고려하는 <span class="nw">페이셜&amp;바디&amp;헤드</span> <span class="nw">흐름케어 전문 스파입니다.</span></p>
+        </div>
+        <div class="body reveal">
+          <p>눈에 보이는 피부 상태만이 아닌, 피부 타입, 두피, 컨디션, 순환 흐름을 기반으로 1:1 맞춤 상담부터 <span class="nw">관리진행까지</span></p>
+          <p>윤곽 관리, 페이셜 안티에이징 케어부터 바디 흐름 케어까지 과정의 편안함과 관리의 밀도를 <span class="nw">중요하게 생각합니다.</span></p>
+          <p><span class="em">100% 예약제 / 1:1 프라이빗 관리로</span> 조용하고 편안한 공간에서 나만을 위한 시간을 <span class="nw">경험하실 수 있습니다.</span></p>
+        </div>
+      </div>
+      <ol class="pillars">
+        <li class="reveal"><p class="no">01 · Consult</p><h3>1:1 맞춤 상담</h3><p>피부 타입, 두피, 컨디션, 순환 흐름을 기반으로</p></li>
+        <li class="reveal"><p class="no">02 · Care</p><h3>대표원장 1:1 맞춤 관리</h3><p>과정의 편안함과 관리의 밀도</p></li>
+        <li class="reveal"><p class="no">03 · Private</p><h3>100% 예약제</h3><p>조용하고 편안한 공간에서 나만을 위한 시간</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <svg class="flow" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M0 28 C 180 52, 360 4, 600 28 S 1020 52, 1200 28"/></svg>
+
+  <section class="sec finder" id="finder" aria-labelledby="finder-h" style="padding-top:clamp(48px,7vw,88px)">
+    <div class="wrap">
+      <p class="label reveal">Find your flow</p>
+      <h2 class="h2 reveal" id="finder-h">나에게 맞는 흐름 찾기</h2>
+      <p class="sub reveal">고민을 고르면 해당 메뉴로 안내해 드려요.</p>
+      <div class="chips reveal" role="group" aria-label="고민 고르기">
+        <button type="button" class="chip" data-go="g1" aria-pressed="false"><small>FACE</small>얼굴 윤곽 · 광채</button>
+        <button type="button" class="chip" data-go="g2" aria-pressed="false"><small>SHOULDER · BACK</small>어깨 · 등 · 상체</button>
+        <button type="button" class="chip" data-go="g3" aria-pressed="false"><small>BODY</small>다리 · 하체</button>
+        <button type="button" class="chip" data-go="g4" aria-pressed="false"><small>MEN</small>남성 관리</button>
+        <button type="button" class="chip" data-go="g5" aria-pressed="false"><small>PEEL</small>필링 프로그램</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="menu-head reveal">
+        <div>
+          <p class="label">Menu</p>
+          <h2 class="h2" id="menu-h">Flow care menu</h2>
+        </div>
+        <nav class="tabs" aria-label="메뉴 묶음"><a href="#g1">01 Facial</a><a href="#g2">02 Facial &amp; Body</a><a href="#g3">03 Body</a><a href="#g4">04 Men</a><a href="#g5">05 Peeling</a></nav>
+      </div>
+      <div class="book">
+        <section class="grp reveal" id="g1" aria-labelledby="g1-h">
+          <p class="no">01</p>
+          <h3 id="g1-h">FLOW Facial<small>FLOW 페이셜흐름케어</small></h3>
+          <ul class="items">
+            <li><span class="nm">REAL브이윤곽케어</span><span class="dots" aria-hidden="true"></span><span class="pr">100,000</span></li>
+            <li><span class="nm">청담4D윤곽케어 <span class="nw">(탄력•광채•볼륨)</span></span><span class="dots" aria-hidden="true"></span><span class="pr">120,000</span></li>
+            <li><span class="nm">All빛케어</span><span class="dots" aria-hidden="true"></span><span class="pr">130,000</span></li>
+            <li><span class="nm">멜라리셋</span><span class="dots" aria-hidden="true"></span><span class="pr">140,000</span></li>
+            <li><span class="nm">청담올빛윤곽</span><span class="dots" aria-hidden="true"></span><span class="pr">160,000</span></li>
+          </ul>
+        </section>
+        <section class="grp reveal" id="g2" aria-labelledby="g2-h">
+          <p class="no">02</p>
+          <h3 id="g2-h">FLOW Facial &amp; Body<small>FLOW페이셜•바디복합흐름케어</small></h3>
+          <ul class="items">
+            <li><span class="nm">Shoulder&amp;Facial</span><span class="dots" aria-hidden="true"></span><span class="pr">140,000</span></li>
+            <li><span class="nm">Back&amp;Facial <span class="nw">(백앤페이셜)</span></span><span class="dots" aria-hidden="true"></span><span class="pr">150,000</span></li>
+            <li><span class="nm">상체흐름케어 <span class="nw">(상체 밸런스•순환•이완)</span></span><span class="dots" aria-hidden="true"></span><span class="pr">170,000</span></li>
+          </ul>
+        </section>
+        <section class="grp reveal" id="g3" aria-labelledby="g3-h">
+          <p class="no">03</p>
+          <h3 id="g3-h">FLOW Body<small>FLOW바디흐름케어</small></h3>
+          <ul class="items">
+            <li><span class="nm">LegFlowCare <span class="nw">(다리흐름케어)</span></span><span class="dots" aria-hidden="true"></span><span class="pr">130,000</span></li>
+            <li><span class="nm">하체흐름케어 <span class="nw">(부종• 슬림• 힙밸런스)</span></span><span class="dots" aria-hidden="true"></span><span class="pr">150,000</span></li>
+          </ul>
+        </section>
+        <section class="grp reveal" id="g4" aria-labelledby="g4-h">
+          <p class="no">04</p>
+          <h3 id="g4-h">FLOW Men's<small>FLOW맨즈흐름케어</small></h3>
+          <ul class="items">
+            <li><span class="nm">Men's REAL브이페이셜케어</span><span class="dots" aria-hidden="true"></span><span class="pr">110,000</span></li>
+            <li><span class="nm">Men's 숄더 &amp; 페이셜 케어</span><span class="dots" aria-hidden="true"></span><span class="pr">150,000</span></li>
+          </ul>
+        </section>
+        <section class="grp reveal" id="g5" aria-labelledby="g5-h">
+          <p class="no">05</p>
+          <h3 id="g5-h">Premium Peeling<small>초이드스파 프리미엄 필링프로그램</small></h3>
+          <ul class="items">
+            <li><span class="nm">엑소뮨 화이트 스피큘 케어</span><span class="dots" aria-hidden="true"></span><span class="pr">100,000</span></li>
+            <li><span class="nm">바이오리필 하이브리드 케어</span><span class="dots" aria-hidden="true"></span><span class="pr">200,000</span></li>
+            <li><span class="nm">바이오리필 하이브리드 3회</span><span class="dots" aria-hidden="true"></span><span class="pr">550,000</span></li>
+          </ul>
+        </section>
+      </div>
+      <p class="menu-note reveal">가격은 네이버 플레이스 가격표 기준이에요(단위 원). <span class="nw">원하시는 시간 예약어려울 시 문의주세요</span></p>
+      <div class="btns menu-cta reveal">
+        <a class="btn solid" href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
+        <a class="btn line" href="https://pf.kakao.com/_xjJuyn" target="_blank" rel="noopener">카카오채널 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="visit">
+        <div class="reveal">
+          <p class="label">Visit</p>
+          <h2 class="h2" id="visit-h">Visit the spa</h2>
+          <dl class="info">
+            <div class="row"><dt lang="en">Address</dt><dd>충북 청주시 흥덕구 청향로5번길 6 <span class="nw">2층</span></dd></div>
+            <div class="row"><dt lang="en">Bus</dt><dd>비하새동네,영조 1차APT 정류장 하차 후 바디프랜드와 타이어테크사이 골목길로 올라신 후 GS25편의점 건물 왼쪽편 출입구 2층으로 <span class="nw">올라오세요.</span></dd></div>
+            <div class="row"><dt lang="en">Parking</dt><dd>자차 이용시 주차는 매장입구 앞 주차장 이용이 <span class="nw">가능합니다.</span></dd></div>
+            <div class="row"><dt lang="en">Call</dt><dd><a class="nw" href="tel:050713993632">0507-1399-3632</a></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn line" href="https://map.naver.com/p/entry/place/2076330122" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn line" href="https://m.place.naver.com/place/2076330122/home" target="_blank" rel="noopener">네이버 플레이스</a>
+          </div>
+          <p class="links"><a href="https://www.instagram.com/choi.de.spa_official" target="_blank" rel="noopener">Instagram <span class="nw">@choi.de.spa_official</span></a><a href="https://blog.naver.com/choi_de_spa" target="_blank" rel="noopener">네이버 블로그</a></p>
+        </div>
+        <div class="reveal">
+          <iframe class="mapframe" src="https://www.google.com/maps?q=%EC%B6%A9%EB%B6%81%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%ED%9D%A5%EB%8D%95%EA%B5%AC%20%EC%B2%AD%ED%96%A5%EB%A1%9C5%EB%B2%88%EA%B8%B8%206&amp;z=17&amp;output=embed" title="초이드스파 위치 지도 · 충북 청주시 흥덕구 청향로5번길 6" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserve" id="reserve" aria-labelledby="reserve-h">
+    <div class="wrap">
+      <div class="card reveal">
+        <svg class="mono" viewBox="0 0 1032 1068" aria-hidden="true" focusable="false"><use href="#cd-mono"/></svg>
+        <p class="label" style="margin-top:18px">1:1 Private · 100% Reservation</p>
+        <h2 class="h2" id="reserve-h">Reservation</h2>
+        <p class="sub">100% 예약제 · 야간케어는 DM이나 <span class="nw">카카오채널로 문의주세요.</span></p>
+        <div class="btns">
+          <a class="btn solid" href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
+          <a class="btn line" href="https://pf.kakao.com/_xjJuyn" target="_blank" rel="noopener">야간예약 카카오채널</a>
+        </div>
+        <p class="tel">전화 <a href="tel:050713993632">0507-1399-3632</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="CHOI DE SPA 초이드스파 처음으로"><svg viewBox="0 0 1032 1068" aria-hidden="true" focusable="false"><use href="#cd-mono"/></svg><span>CHOI DE SPA</span></a>
+    <div class="rows">
+      <p><span class="nw">초이드스파 청주비하점</span>&nbsp;· 충북 청주시 흥덕구 청향로5번길 6 <span class="nw">2층</span>&nbsp;· <a class="nw" href="tel:050713993632">0507-1399-3632</a></p>
+      <p><a href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>&nbsp;· <a href="https://pf.kakao.com/_xjJuyn" target="_blank" rel="noopener">카카오채널</a>&nbsp;· <a href="https://www.instagram.com/choi.de.spa_official" target="_blank" rel="noopener">Instagram</a>&nbsp;· <a href="https://blog.naver.com/choi_de_spa" target="_blank" rel="noopener">Blog</a></p>
+    </div>
+    <p class="copy" lang="en">© CHOI DE SPA</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 예약">
+  <a href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
+  <a href="https://pf.kakao.com/_xjJuyn" target="_blank" rel="noopener">카카오채널</a>
+  <a href="tel:050713993632">전화</a>
+</nav>
+
+<script>
+(function(){
+  /* 나타나기 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.02});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 1600);
+  var tk=false;
+  window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }); },{passive:true});
+
+  /* 흐르는 선 — 화면에 들어오면 setInterval로 그림(동작 줄이기 설정에서도 그림 · 다올 방침) */
+  var flows=[].slice.call(document.querySelectorAll('.flow path'));
+  flows.forEach(function(p){ p.style.strokeDasharray='1 1'; p.style.strokeDashoffset='1'; p._d=0; });
+  function draw(p){ if(p._t) return; p._t=setInterval(function(){ p._d=Math.min(1,p._d+.025); p.style.strokeDashoffset=String(1-p._d); if(p._d>=1){ clearInterval(p._t); } },30); }
+  var poll=setInterval(function(){
+    var left=0;
+    flows.forEach(function(p){ if(p._t) return; left++; var r=p.parentNode.getBoundingClientRect(); if(r.top < window.innerHeight*0.92 && r.bottom>0){ draw(p); } else if(document.visibilityState==='hidden'){ draw(p); } });
+    if(!left) clearInterval(poll);
+  },150);
+
+  /* 앵커 이동(R-25) */
+  var HEAD_SEL='.site-head';
+  function go(id, after){
+    var el=document.querySelector(id); if(!el) return false;
+    var head=document.querySelector(HEAD_SEL); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } if(after) after(el); }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+    return true;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    if(go(id, id.charAt(1)==='g' ? hl : null)){ e.preventDefault(); }
+  });
+
+  /* 흐름 찾기 · 메뉴 탭 — 해당 묶음으로 이동 + 잠깐 강조 */
+  var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
+  function hl(el){
+    [].forEach.call(document.querySelectorAll('.grp.hl'),function(g){ g.classList.remove('hl'); });
+    el.classList.add('is-in'); el.classList.add('hl');
+    tabs.forEach(function(t){ t.classList.toggle('on', t.getAttribute('href')==='#'+el.id); });
+    setTimeout(function(){ el.classList.remove('hl'); }, 2400);
+  }
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(c){ c.addEventListener('click',function(){
+    chips.forEach(function(x){ x.setAttribute('aria-pressed', x===c ? 'true' : 'false'); });
+    go('#'+c.getAttribute('data-go'), hl);
+  }); });
+})();
+</script>
+</body>
+</html>
