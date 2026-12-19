@@ -56,6 +56,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-size:16px; line-height:1.75; letter-spacing:-.005em; }
 .wrap{ width:min(var(--wrap), 100% - 40px); margin-inline:auto; }
 .en{ font-family:var(--en); letter-spacing:.06em; }
+.num,.items .pr,.card .tel a,.grp .no{ font-family:var(--ko); font-variant-numeric:lining-nums tabular-nums; letter-spacing:.02em; }
 .label{ font-family:var(--en); font-size:.78rem; letter-spacing:.32em; text-transform:uppercase; color:var(--soft); }
 .dark .label{ color:var(--gold-t); }
 .h2{ font-family:var(--en); font-weight:400; font-size:clamp(2rem,4.6vw,3.2rem); line-height:1.15; letter-spacing:.04em; margin-top:10px; }
@@ -86,7 +87,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
 .logo span{ font-family:var(--en); font-size:1.15rem; letter-spacing:.08em; white-space:nowrap; }
 .nav{ display:flex; align-items:center; gap:28px; }
 .nav a:not(.btn){ font-family:var(--en); font-size:.88rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); }
-@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--gold); } }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:#7A5E3A; } }
 .nav .btn{ min-height:42px; padding:.5em 1.15em; font-size:.88rem; white-space:nowrap; }
 .snav{ display:none; }
 
@@ -115,17 +116,12 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
 .about .body p{ color:#4A3B32; font-size:1.02rem; }
 .about .body p + p{ margin-top:1.15em; }
 .about .body .em{ color:var(--ink); font-weight:600; }
-.pillars{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:clamp(48px,6vw,72px); }
-.pillars li{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:26px 24px 28px; }
-.pillars .no{ font-family:var(--en); font-size:.8rem; letter-spacing:.2em; color:var(--gold); }
-.pillars h3{ margin-top:10px; font-size:1.12rem; font-weight:600; }
-.pillars p{ margin-top:8px; font-size:.95rem; color:var(--soft); line-height:1.7; }
 
 /* 흐름 찾기 */
 .finder{ text-align:center; }
 .finder .chips{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:30px; }
 .chip{ min-height:48px; padding:.6em 1.3em; border:1px solid var(--line); border-radius:999px; background:var(--card); font:inherit; font-size:.95rem; color:var(--ink); cursor:pointer; transition:background .25s ease, color .25s ease, border-color .25s ease; }
-.chip small{ display:block; font-family:var(--en); font-size:.66rem; letter-spacing:.22em; color:var(--gold); line-height:1.2; }
+.chip small{ display:block; font-family:var(--en); font-size:.66rem; letter-spacing:.22em; color:#7A5E3A; line-height:1.2; }
 .chip[aria-pressed="true"]{ background:var(--brown); color:var(--ivory); border-color:var(--brown); }
 .chip[aria-pressed="true"] small{ color:var(--gold-t); }
 @media (hover:hover){ .chip:hover{ border-color:var(--brown); } }
@@ -159,7 +155,8 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
 .card .sub{ margin-top:12px; }
 .card .btns{ justify-content:center; margin-top:28px; }
 .card .tel{ margin-top:22px; font-size:.95rem; color:var(--soft); }
-.card .tel a{ font-family:var(--en); font-size:1.15rem; letter-spacing:.06em; color:var(--ink); border-bottom:1px solid var(--line); }
+.card .tel a{ font-size:1.1rem; color:var(--ink); border-bottom:1px solid var(--line); }
+.card .tel a.dm{ font-family:var(--en); font-size:1rem; letter-spacing:.06em; }
 
 /* 오시는 길 */
 .visit{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(28px,5vw,72px); align-items:start; }
@@ -197,12 +194,15 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
   .facts{ grid-template-columns:repeat(2,minmax(0,1fr)); }
   .facts li:nth-child(3){ border-left:0; }
   .facts li:nth-child(n+3){ border-top:1px solid rgba(205,180,140,.35); }
-  .pillars{ grid-template-columns:minmax(0,1fr); }
   body{ padding-bottom:58px; }
   .quick{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); position:fixed; left:0; right:0; bottom:0; z-index:60; background:var(--brown); padding-bottom:env(safe-area-inset-bottom); --focus:#EDE3D6; }
   .quick a{ display:flex; align-items:center; justify-content:center; min-height:58px; font-size:.92rem; font-weight:600; color:var(--ivory); white-space:nowrap; border-left:1px solid rgba(237,227,214,.18); }
   .quick a:first-child{ border-left:0; background:var(--ivory); color:var(--brown); }
   .quick a:first-child:focus-visible{ outline-color:var(--brown); outline-offset:-4px; }
+}
+@media (max-width:899.98px) and (max-height:480px){
+  :root{ --head:60px; }
+  .snav{ display:none; }
 }
 @media (max-width:519.98px){
   .nav .btn{ padding:.5em .9em; }
@@ -219,7 +219,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
   <div class="wrap bar">
     <a class="logo" href="#top" aria-label="CHOI DE SPA 초이드스파 처음으로"><svg viewBox="0 0 1032 1068" aria-hidden="true" focusable="false"><use href="#cd-mono"/></svg><span>CHOI DE SPA</span></a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#about">About</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+      <a href="#about">About</a><a href="#finder">Flow</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
       <a class="btn solid" href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
     </nav>
   </div>
@@ -239,7 +239,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
       </div>
       <ul class="facts reveal" aria-label="초이드스파 한눈에">
         <li><b>PRIVATE</b>청주 비하동 <span class="nw">프라이빗 에스테틱</span></li>
-        <li><b>1 : 1</b>대표원장 <span class="nw">1:1 맞춤 케어</span></li>
+        <li><b><span class="num">1 : 1</span></b>대표원장 <span class="nw">1:1 맞춤 케어</span></li>
         <li><b>CARE</b>윤곽 · 바디 · <span class="nw">헤드스파</span></li>
         <li><b>RESERVATION</b>100% 예약제</li>
       </ul>
@@ -257,16 +257,10 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
           <p class="lead">피부와 몸의 흐름을 함께 고려하는 <span class="nw">페이셜&amp;바디&amp;헤드</span> <span class="nw">흐름케어 전문 스파입니다.</span></p>
         </div>
         <div class="body reveal">
-          <p>눈에 보이는 피부 상태만이 아닌, 피부 타입, 두피, 컨디션, 순환 흐름을 기반으로 1:1 맞춤 상담부터 <span class="nw">관리진행까지</span></p>
-          <p>윤곽 관리, 페이셜 안티에이징 케어부터 바디 흐름 케어까지 과정의 편안함과 관리의 밀도를 <span class="nw">중요하게 생각합니다.</span></p>
+          <p>눈에 보이는 피부 상태만이 아닌, 피부 타입, 두피, 컨디션, 순환 흐름을 기반으로 1:1 맞춤 상담부터 관리진행까지 윤곽 관리, 페이셜 안티에이징 케어부터 바디 흐름 케어까지 과정의 편안함과 관리의 밀도를 <span class="nw">중요하게 생각합니다.</span></p>
           <p><span class="em">100% 예약제 / 1:1 프라이빗 관리로</span> 조용하고 편안한 공간에서 나만을 위한 시간을 <span class="nw">경험하실 수 있습니다.</span></p>
         </div>
       </div>
-      <ol class="pillars">
-        <li class="reveal"><p class="no">01 · Consult</p><h3>1:1 맞춤 상담</h3><p>피부 타입, 두피, 컨디션, 순환 흐름을 기반으로</p></li>
-        <li class="reveal"><p class="no">02 · Care</p><h3>대표원장 1:1 맞춤 관리</h3><p>과정의 편안함과 관리의 밀도</p></li>
-        <li class="reveal"><p class="no">03 · Private</p><h3>100% 예약제</h3><p>조용하고 편안한 공간에서 나만을 위한 시간</p></li>
-      </ol>
     </div>
   </section>
 
@@ -275,7 +269,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
   <section class="sec finder" id="finder" aria-labelledby="finder-h" style="padding-top:clamp(48px,7vw,88px)">
     <div class="wrap">
       <p class="label reveal">Find your flow</p>
-      <h2 class="h2 reveal" id="finder-h">나에게 맞는 흐름 찾기</h2>
+      <h2 class="h2 reveal" id="finder-h">나에게 맞는 <span class="nw">흐름 찾기</span></h2>
       <p class="sub reveal">고민을 고르면 해당 메뉴로 안내해 드려요.</p>
       <div class="chips reveal" role="group" aria-label="고민 고르기">
         <button type="button" class="chip" data-go="g1" aria-pressed="false"><small>FACE</small>얼굴 윤곽 · 광채</button>
@@ -294,7 +288,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
           <p class="label">Menu</p>
           <h2 class="h2" id="menu-h">Flow care menu</h2>
         </div>
-        <nav class="tabs" aria-label="메뉴 묶음"><a href="#g1">01 Facial</a><a href="#g2">02 Facial &amp; Body</a><a href="#g3">03 Body</a><a href="#g4">04 Men</a><a href="#g5">05 Peeling</a></nav>
+        <nav class="tabs" aria-label="메뉴 묶음"><a href="#g1"><span class="num">01</span> Facial</a><a href="#g2"><span class="num">02</span> Facial &amp; Body</a><a href="#g3"><span class="num">03</span> Body</a><a href="#g4"><span class="num">04</span> Men</a><a href="#g5"><span class="num">05</span> Peeling</a></nav>
       </div>
       <div class="book">
         <section class="grp reveal" id="g1" aria-labelledby="g1-h">
@@ -339,7 +333,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
           <ul class="items">
             <li><span class="nm">엑소뮨 화이트 스피큘 케어</span><span class="dots" aria-hidden="true"></span><span class="pr">100,000</span></li>
             <li><span class="nm">바이오리필 하이브리드 케어</span><span class="dots" aria-hidden="true"></span><span class="pr">200,000</span></li>
-            <li><span class="nm">바이오리필 하이브리드 3회</span><span class="dots" aria-hidden="true"></span><span class="pr">550,000</span></li>
+            <li><span class="nm">바이오리필 <span class="nw">하이브리드 3회</span></span><span class="dots" aria-hidden="true"></span><span class="pr">550,000</span></li>
           </ul>
         </section>
       </div>
@@ -380,14 +374,14 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
     <div class="wrap">
       <div class="card reveal">
         <svg class="mono" viewBox="0 0 1032 1068" aria-hidden="true" focusable="false"><use href="#cd-mono"/></svg>
-        <p class="label" style="margin-top:18px">1:1 Private · 100% Reservation</p>
+        <p class="label" style="margin-top:18px"><span class="num">1:1</span> Private · <span class="num">100%</span> Reservation</p>
         <h2 class="h2" id="reserve-h">Reservation</h2>
-        <p class="sub">100% 예약제 · 야간케어는 DM이나 <span class="nw">카카오채널로 문의주세요.</span></p>
+        <p class="sub">100% 예약제 · 야간케어는 인스타그램 DM이나 <span class="nw">카카오채널로 문의주세요.</span></p>
         <div class="btns">
           <a class="btn solid" href="https://naver.me/Fto9PFhw" target="_blank" rel="noopener">네이버 예약</a>
           <a class="btn line" href="https://pf.kakao.com/_xjJuyn" target="_blank" rel="noopener">야간예약 카카오채널</a>
         </div>
-        <p class="tel">전화 <a href="tel:050713993632">0507-1399-3632</a></p>
+        <p class="tel">전화 <a href="tel:050713993632">0507-1399-3632</a> · <a class="dm" href="https://www.instagram.com/choi.de.spa_official" target="_blank" rel="noopener">Instagram DM</a></p>
       </div>
     </div>
   </section>
