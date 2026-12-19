@@ -20,6 +20,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="favicon-cd.png" type="image/png" />
 <link rel="apple-touch-icon" href="favicon-cd.png" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"초이드스파 CHOI DE SPA","alternateName":"초이드스파 청주비하점","url":"https://choidespa-sample.lgt3232.workers.dev/","image":"https://choidespa-sample.lgt3232.workers.dev/og-cd.jpg","telephone":"+82-507-1399-3632","address":{"@type":"PostalAddress","streetAddress":"청향로5번길 6 2층","addressLocality":"청주시 흥덕구","addressRegion":"충북","addressCountry":"KR"},"sameAs":["https://www.instagram.com/choi.de.spa_official","https://blog.naver.com/choi_de_spa"]}</script>
 <link rel="preload" href="cd-pretendard.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="cd-marcellus.woff2" as="font" type="font/woff2" crossorigin />
 <style>
@@ -47,7 +48,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 @font-face{ font-family:"CD Pretendard"; src:url("cd-pretendard.woff2") format("woff2"); font-weight:300 700; font-display:swap; }
 @font-face{ font-family:"CD Marcellus"; src:url("cd-marcellus.woff2") format("woff2"); font-weight:400; font-display:swap; }
 :root{
-  --brown:#2E1E17; --brown2:#3A2820; --cream:#F5EFE7; --ivory:#EDE3D6; --card:#FBF8F3;
+  --brown:#2E1E17; --cream:#F5EFE7; --ivory:#EDE3D6; --card:#FBF8F3;
   --ink:#2E1E17; --soft:#6B5A4F; --gold:#B39A74; --gold-t:#CDB48C; --line:#DED2C3;
   --ko:"CD Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --en:"CD Marcellus","CD Pretendard",Georgia,"Times New Roman",sans-serif;
@@ -56,7 +57,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-size:16px; line-height:1.75; letter-spacing:-.005em; }
 .wrap{ width:min(var(--wrap), 100% - 40px); margin-inline:auto; }
 .en{ font-family:var(--en); letter-spacing:.06em; }
-.num,.items .pr,.card .tel a,.grp .no{ font-family:var(--ko); font-variant-numeric:lining-nums tabular-nums; letter-spacing:.02em; }
+.num,.card .tel a{ font-family:var(--ko); font-variant-numeric:lining-nums tabular-nums; letter-spacing:.02em; }
 .label{ font-family:var(--en); font-size:.78rem; letter-spacing:.32em; text-transform:uppercase; color:var(--soft); }
 .dark .label{ color:var(--gold-t); }
 .h2{ font-family:var(--en); font-weight:400; font-size:clamp(2rem,4.6vw,3.2rem); line-height:1.15; letter-spacing:.04em; margin-top:10px; }
@@ -125,7 +126,6 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
 .chip[aria-pressed="true"]{ background:var(--brown); color:var(--ivory); border-color:var(--brown); }
 .chip[aria-pressed="true"] small{ color:var(--gold-t); }
 @media (hover:hover){ .chip:hover{ border-color:var(--brown); } }
-.finder .note{ margin-top:16px; font-size:.86rem; color:var(--soft); }
 
 /* 메뉴북 */
 .menu-head{ display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:18px; }
@@ -134,16 +134,16 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
 .tabs a.on{ color:var(--ivory); border-bottom-color:var(--gold-t); }
 @media (hover:hover){ .tabs a:hover{ color:var(--ivory); } }
 .book{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,3vw,32px) clamp(28px,5vw,72px); margin-top:clamp(40px,5vw,60px); }
-.grp{ position:relative; padding:26px 0 8px; border-top:1px solid rgba(205,180,140,.45); scroll-margin-top:calc(var(--head) + 24px); transition:background .6s ease; }
+.grp{ position:relative; padding:26px 0 8px; border-top:1px solid rgba(205,180,140,.45); transition:background .6s ease; }
 .grp.hl{ background:rgba(237,227,214,.07); box-shadow:0 0 0 14px rgba(237,227,214,.07); }
-.grp .no{ font-family:var(--en); font-size:.8rem; letter-spacing:.24em; color:var(--gold-t); }
+.grp .no{ font-family:var(--ko); font-variant-numeric:lining-nums tabular-nums; font-size:.8rem; letter-spacing:.24em; color:var(--gold-t); }
 .grp h3{ margin-top:6px; font-family:var(--en); font-weight:400; font-size:clamp(1.25rem,2vw,1.45rem); letter-spacing:.03em; color:var(--ivory); }
 .grp h3 small{ display:block; margin-top:2px; font-family:var(--ko); font-size:.86rem; letter-spacing:0; color:#CFC1AF; }
 .items{ margin-top:16px; }
 .items li{ display:flex; align-items:baseline; gap:12px; padding:11px 0; }
 .items .nm{ font-size:1rem; color:#EFE6DA; }
 .items .dots{ flex:1; min-width:24px; border-bottom:1px dotted rgba(205,180,140,.6); transform:translateY(-4px); }
-.items .pr{ font-family:var(--en); font-size:1rem; letter-spacing:.04em; color:var(--gold-t); white-space:nowrap; }
+.items .pr{ font-family:var(--ko); font-variant-numeric:lining-nums tabular-nums; font-size:1rem; letter-spacing:.02em; color:var(--gold-t); white-space:nowrap; }
 .menu-note{ margin-top:clamp(32px,4vw,44px); font-size:.88rem; color:#CFC1AF; }
 .menu-cta{ margin-top:20px; }
 
@@ -434,6 +434,7 @@ body{ font-family:var(--ko); color:var(--ink); background:var(--cream); font-siz
   var HEAD_SEL='.site-head';
   function go(id, after){
     var el=document.querySelector(id); if(!el) return false;
+    if(el.classList.contains("reveal")){ el.classList.add("is-in"); el.style.transition="none"; el.offsetHeight; el.style.transition=""; }
     var head=document.querySelector(HEAD_SEL); var off=(head ? head.getBoundingClientRect().height : 0)+10;
     var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
     var dur=650, s0=null, done=false;
